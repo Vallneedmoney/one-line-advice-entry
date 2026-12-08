@@ -7,6 +7,7 @@ Writes one line of advice for someone starting over to /output/entry.txt.
 import os
 
 ENTRY = (
+    # One actionable morning: food, movement, then the rebuild.
     "Before you rebuild anything, eat a real breakfast, walk twenty minutes, "
     "and let your body believe the day is normal."
 )
